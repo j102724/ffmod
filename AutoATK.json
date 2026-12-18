@@ -1,9 +1,9 @@
 [
   {
-    "Author": "The Combat Reborn Team / NiGuangOwO（本地化&适配）",
+    "Author": "The Combat Reborn Team / NiGuangOwO（本地化适配）",
     "Name": "A.ATK Bossmod Reborn CN",
-    "Punchline": "国服本地化适配&插件生态联动（每日同步上游最新版）",
-    "Description": "Boss技能范围提示（汉化）\n国服本地化适配&插件生态联动（每日同步上游最新版）",
+    "Punchline": "Boss 战斗机制辅助工具",
+    "Description": "Boss技能范围提示（汉化）\n提供 Boss 战斗雷达、机制辅助、冷却规划和战斗回放分析。",
     "Tags": [
       "combat",
       "boss",
@@ -15,7 +15,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.15",
+    "AssemblyVersion": "7.5.8.17",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1796442978"
+    "LastUpdate": "1797429012"
   },
   {
     "Author": "The Combat Reborn Team",
@@ -57,28 +57,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
-    "AssemblyVersion": "7.5.8.23",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.23/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.25/latest.zip",
+    "AssemblyVersion": "7.5.8.25",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.25/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* Update RebornMaterial and fixed issues with the control windows by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1443\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.22...7.5.8.23",
-    "DownloadCount": 3710008
-  },
-  {
-    "Name": "A.ATK vnavmesh CN",
-    "InternalName": "vnavmesh",
-    "Author": "veyn, AtmoOmen",
-    "Punchline": "行遍千里！",
-    "Description": "自动寻路（汉化）\n不仅会自动寻路，还能自动避障。",
-    "ApplicableVersion": "any",
-    "AcceptsFeedback": true,
-    "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/AtmoOmen/ffxiv_navmesh-cn",
-    "IconUrl": "https://plugins.atmoomen.top/icons/vnavmesh-1da76afe.png",
-    "AssemblyVersion": "0.9.5.0",
-    "DownloadLinkInstall": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
-    "DownloadLinkUpdate": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip"
+    "Changelog": "## What's Changed\r\n* Caching fixes and RBMT text and color QOL by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1446\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.24...7.5.8.25",
+    "DownloadCount": 3727593
   },
   {
     "Author": "erdelf, Herculezz",
@@ -140,7 +125,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1320582,
+    "DownloadCount": 1321990,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -164,7 +149,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2396888,
+    "DownloadCount": 2397593,
     "LastUpdate": 1793070912,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
