@@ -15,7 +15,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.17",
+    "AssemblyVersion": "7.5.8.21",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797429012"
+    "LastUpdate": "1797680157"
   },
   {
     "Author": "The Combat Reborn Team",
@@ -63,7 +63,23 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* Caching fixes and RBMT text and color QOL by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1446\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.24...7.5.8.25",
-    "DownloadCount": 3727593
+    "DownloadCount": 3730653
+  },
+  {
+    "Name": "A.ATK vnavmesh CN",
+    "InternalName": "vnavmesh",
+    "Author": "veyn, AtmoOmen",
+    "Punchline": "行遍千里！",
+    "Description": "自动寻路（汉化）\n不仅会自动寻路，还能自动避障。",
+    "ApplicableVersion": "any",
+    "AcceptsFeedback": true,
+    "DalamudApiLevel": 15,
+    "RepoUrl": "https://github.com/AtmoOmen/ffxiv_navmesh-cn",
+    "IconUrl": "https://plugins.atmoomen.top/icons/vnavmesh-1da76afe.png",
+    "AssemblyVersion": "0.9.5.0",
+    "DownloadLinkInstall": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
+    "DownloadLinkUpdate": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
+    "DownloadCount": 435090
   },
   {
     "Author": "erdelf, Herculezz",
@@ -107,11 +123,11 @@
       "OCH"
     ],
     "DalamudApiLevel": 15,
-    "AssemblyVersion": "4.5.0.1",
+    "AssemblyVersion": "5.0.0.0",
     "DownloadLinkInstall": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
-    "DownloadCount": 320704,
-    "LastUpdated": 1797108887732
+    "DownloadCount": 326665,
+    "LastUpdated": 1797632713748
   },
   {
     "Author": "Team Wrath",
@@ -125,7 +141,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1321990,
+    "DownloadCount": 1322900,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -149,14 +165,14 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2397593,
-    "LastUpdate": 1793070912,
-    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/install/latest.zip",
-    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.33/update/latest.zip",
-    "AssemblyVersion": "3.9.2.33",
+    "DownloadCount": 2410391,
+    "LastUpdate": 1794578642,
+    "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
+    "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
+    "AssemblyVersion": "3.9.2.34",
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
-    "Changelog": "- Library updates\n- Improvements to map effect tab",
+    "Changelog": "- OnActionEffectApplied: a new script event raised when an action actually lands on a target (EffectResult), linked back to its ActionEffect. (by Redmoonwow)\n- Experimental: status events from hooks: OnGainBuffEffect / OnRemoveBuffEffect / OnUpdateBuffEffect raised from the game functions that write status slots, instead of comparing every status of every object each frame. Off by default, nothing changes unless it is enabled. (by Redmoonwow)",
     "TestingAssemblyVersion": "3.9.2.34",
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/testing.zip",
     "TestingDalamudApiLevel": "15",
