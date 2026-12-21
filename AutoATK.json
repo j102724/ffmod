@@ -15,7 +15,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.21",
+    "AssemblyVersion": "7.5.8.34",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797680157"
+    "LastUpdate": "1797856929"
   },
   {
     "Author": "The Combat Reborn Team",
@@ -57,13 +57,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.25/latest.zip",
-    "AssemblyVersion": "7.5.8.25",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.25/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
+    "AssemblyVersion": "7.5.8.28",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* Caching fixes and RBMT text and color QOL by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1446\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.24...7.5.8.25",
-    "DownloadCount": 3730653
+    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1451\r\n* Fix cycle defaults, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1452\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.27...7.5.8.28",
+    "DownloadCount": 3745719
   },
   {
     "Name": "A.ATK vnavmesh CN",
@@ -79,7 +79,7 @@
     "AssemblyVersion": "0.9.5.0",
     "DownloadLinkInstall": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
     "DownloadLinkUpdate": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
-    "DownloadCount": 435090
+    "DownloadCount": 436822
   },
   {
     "Author": "erdelf, Herculezz",
@@ -141,7 +141,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1322900,
+    "DownloadCount": 1324108,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -165,7 +165,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2410391,
+    "DownloadCount": 2416498,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
