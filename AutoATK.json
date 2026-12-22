@@ -63,7 +63,7 @@
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
     "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1451\r\n* Fix cycle defaults, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1452\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.27...7.5.8.28",
-    "DownloadCount": 3745719
+    "DownloadCount": 3749496
   },
   {
     "Name": "A.ATK vnavmesh CN",
@@ -79,7 +79,7 @@
     "AssemblyVersion": "0.9.5.0",
     "DownloadLinkInstall": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
     "DownloadLinkUpdate": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
-    "DownloadCount": 436822
+    "DownloadCount": 436984
   },
   {
     "Author": "erdelf, Herculezz",
@@ -141,7 +141,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1324108,
+    "DownloadCount": 1324401,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -165,7 +165,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2416498,
+    "DownloadCount": 2417340,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
