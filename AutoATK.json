@@ -15,7 +15,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.34",
+    "AssemblyVersion": "7.5.8.37",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -27,7 +27,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1797856929"
+    "LastUpdate": "1798190937"
   },
   {
     "Author": "The Combat Reborn Team",
@@ -57,49 +57,13 @@
     "Punchline": "Analyses combat information every frame and finds the best action.",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
-    "AssemblyVersion": "7.5.8.28",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.28/latest.zip",
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.32/latest.zip",
+    "AssemblyVersion": "7.5.8.32",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.32/latest.zip",
     "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
     "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "## What's Changed\r\n* New Crowdin updates by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1451\r\n* Fix cycle defaults, RBMT update by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1452\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.27...7.5.8.28",
-    "DownloadCount": 3749496
-  },
-  {
-    "Name": "A.ATK vnavmesh CN",
-    "InternalName": "vnavmesh",
-    "Author": "veyn, AtmoOmen",
-    "Punchline": "行遍千里！",
-    "Description": "自动寻路（汉化）\n不仅会自动寻路，还能自动避障。",
-    "ApplicableVersion": "any",
-    "AcceptsFeedback": true,
-    "DalamudApiLevel": 15,
-    "RepoUrl": "https://github.com/AtmoOmen/ffxiv_navmesh-cn",
-    "IconUrl": "https://plugins.atmoomen.top/icons/vnavmesh-1da76afe.png",
-    "AssemblyVersion": "0.9.5.0",
-    "DownloadLinkInstall": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
-    "DownloadLinkUpdate": "https://plugins.atmoomen.top/releases/vnavmesh/0.9.5.0/latest.zip",
-    "DownloadCount": 436984
-  },
-  {
-    "Author": "erdelf, Herculezz",
-    "Name": "A.ATK AutoDuty CN",
-    "Punchline": "AutoDuty",
-    "Description": "自动副本（汉化）\nA plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (BossMod AutoRotation, Wrath or RotationSolverReborn)",
-    "InternalName": "AutoDuty",
-    "RepoUrl": "https://github.com/lsl1225/AutoDutyCN",
-    "AssemblyVersion": "0.0.0.398",
-    "DalamudApiLevel": "15",
-    "IconUrl": "https://s3.puni.sh/media/plugin/54/icon-15ug2vnr9m1.png",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/54/image-15l1o9gf3yg.png",
-      "https://s3.puni.sh/media/plugin/54/image-gc84lu4pdpb.png",
-      "https://s3.puni.sh/media/plugin/54/image-vkvtqki3ggh.png",
-      "https://s3.puni.sh/media/plugin/54/image-pw9lcsan22.png",
-      "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip"
+    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.31...7.5.8.32",
+    "DownloadCount": 3775160
   },
   {
     "Author": "Faye, Kage",
@@ -141,7 +105,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1324401,
+    "DownloadCount": 1326063,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -165,7 +129,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2417340,
+    "DownloadCount": 2421958,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
@@ -173,34 +137,9 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "- OnActionEffectApplied: a new script event raised when an action actually lands on a target (EffectResult), linked back to its ActionEffect. (by Redmoonwow)\n- Experimental: status events from hooks: OnGainBuffEffect / OnRemoveBuffEffect / OnUpdateBuffEffect raised from the game functions that write status slots, instead of comparing every status of every object each frame. Off by default, nothing changes unless it is enabled. (by Redmoonwow)",
-    "TestingAssemblyVersion": "3.9.2.34",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/testing.zip",
+    "TestingAssemblyVersion": "3.9.3.0",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.3.0/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/10"
-  },
-  {
-    "Author": "RyougiS",
-    "Name": "A.ATK Pawprint",
-    "InternalName": "Pawprint",
-    "AssemblyVersion": "0.5.20.0",
-    "Description": "驯兽师自动\n驯兽师自动化捕获魔物",
-    "Punchline": "驯兽师自动化捕获魔物",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "Tags": [
-      "Beastmaster",
-      "驯兽师",
-      "捕猎",
-      "斗兽奇弈"
-    ],
-    "RepoUrl": "https://github.com/a16239438/DalamudPlugins",
-    "IconUrl": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/latest.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/latest.zip",
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "AcceptsFeedback": true
   }
 ]
