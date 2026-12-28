@@ -15,7 +15,7 @@
     ],
     "InternalName": "BossModReborn",
     "RepoUrl": "https://github.com/FFXIV-CombatReborn/BossmodReborn",
-    "AssemblyVersion": "7.5.8.37",
+    "AssemblyVersion": "7.5.8.39",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/BMR_Icon.png",
@@ -27,63 +27,7 @@
     "DownloadLinkInstall": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadLinkUpdate": "https://github.com/NiGuangOwO/DalamudPlugins/raw/main/plugins/BossModReborn/latest.zip",
     "DownloadCount": 0,
-    "LastUpdate": "1798190937"
-  },
-  {
-    "Author": "The Combat Reborn Team",
-    "Name": "A.ATK Rotation Solver Reborn",
-    "InternalName": "RotationSolver",
-    "Description": "自动循环\nAnalyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
-    "ApplicableVersion": "any",
-    "DalamudApiLevel": 15,
-    "TestingDalamudApiLevel": 15,
-    "Tags": [
-      "combat",
-      "rotation",
-      "auto",
-      "solver",
-      "pve",
-      "pvp"
-    ],
-    "CategoryTags": [
-      "jobs"
-    ],
-    "LoadRequiredState": 0,
-    "LoadSync": false,
-    "CanUnloadAsync": false,
-    "LoadPriority": 0,
-    "IsTestingExclusive": false,
-    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
-    "Punchline": "Analyses combat information every frame and finds the best action.",
-    "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
-    "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.32/latest.zip",
-    "AssemblyVersion": "7.5.8.32",
-    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.32/latest.zip",
-    "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
-    "TestingAssemblyVersion": "7.4.1.2",
-    "Changelog": "**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.31...7.5.8.32",
-    "DownloadCount": 3778701
-  },
-  {
-    "Author": "erdelf, Herculezz",
-    "Name": "A.ATK AutoDuty CN",
-    "Punchline": "AutoDuty",
-    "Description": "自动副本（汉化）\nA plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (BossMod AutoRotation, Wrath or RotationSolverReborn)",
-    "InternalName": "AutoDuty",
-    "RepoUrl": "https://github.com/lsl1225/AutoDutyCN",
-    "AssemblyVersion": "0.0.0.398",
-    "DalamudApiLevel": "15",
-    "IconUrl": "https://s3.puni.sh/media/plugin/54/icon-15ug2vnr9m1.png",
-    "ImageUrls": [
-      "https://s3.puni.sh/media/plugin/54/image-15l1o9gf3yg.png",
-      "https://s3.puni.sh/media/plugin/54/image-gc84lu4pdpb.png",
-      "https://s3.puni.sh/media/plugin/54/image-vkvtqki3ggh.png",
-      "https://s3.puni.sh/media/plugin/54/image-pw9lcsan22.png",
-      "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
-    ],
-    "DownloadLinkInstall": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip"
+    "LastUpdate": "1798285510"
   },
   {
     "Author": "Faye, Kage",
@@ -125,7 +69,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1326399,
+    "DownloadCount": 1327965,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -149,7 +93,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2422636,
+    "DownloadCount": 2426269,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
@@ -157,8 +101,8 @@
     "ApplicableVersion": "any",
     "DalamudApiLevel": "15",
     "Changelog": "- OnActionEffectApplied: a new script event raised when an action actually lands on a target (EffectResult), linked back to its ActionEffect. (by Redmoonwow)\n- Experimental: status events from hooks: OnGainBuffEffect / OnRemoveBuffEffect / OnUpdateBuffEffect raised from the game functions that write status slots, instead of comparing every status of every object each frame. Off by default, nothing changes unless it is enabled. (by Redmoonwow)",
-    "TestingAssemblyVersion": "3.9.3.1",
-    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.3.1/install/testing.zip",
+    "TestingAssemblyVersion": "3.9.3.5",
+    "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.3.5/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/10"
   }
