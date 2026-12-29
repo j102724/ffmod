@@ -30,6 +30,62 @@
     "LastUpdate": "1798285510"
   },
   {
+    "Author": "The Combat Reborn Team",
+    "Name": "A.ATK Rotation Solver Reborn",
+    "InternalName": "RotationSolver",
+    "Description": "自动循环\nAnalyses combat information every frame and finds the best action.\n\nThis means almost all the information available in one frame in combat, including the status of all players in the party, the status of any hostile targets, skill cooldowns, the MP and HP of characters, the location of characters, casting status of the hostile target, combo, combat duration, player level, etc.\nThen, it will highlight the best action on the hot bar, or help you to click on it.\nIt is designed for `general combat`, not for savage or ultimate. Use it carefully.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
+    "Tags": [
+      "combat",
+      "rotation",
+      "auto",
+      "solver",
+      "pve",
+      "pvp"
+    ],
+    "CategoryTags": [
+      "jobs"
+    ],
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IsTestingExclusive": false,
+    "IconUrl": "https://raw.githubusercontent.com/FFXIV-CombatReborn/RebornAssets/main/IconAssets/RSR_Icon.png",
+    "Punchline": "Analyses combat information every frame and finds the best action.",
+    "RepoUrl": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.35/latest.zip",
+    "AssemblyVersion": "7.5.8.35",
+    "DownloadLinkUpdate": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.5.8.35/latest.zip",
+    "DownloadLinkTesting": "https://github.com/FFXIV-CombatReborn/RotationSolverReborn/releases/download/7.4.1.2/latest.zip",
+    "TestingAssemblyVersion": "7.4.1.2",
+    "Changelog": "## What's Changed\r\n* Fix for Dalamud CN font memory leak by @LTS-FFXIV in https://github.com/FFXIV-CombatReborn/RotationSolverReborn/pull/1461\r\n\r\n\r\n**Full Changelog**: https://github.com/FFXIV-CombatReborn/RotationSolverReborn/compare/7.5.8.33...7.5.8.35",
+    "DownloadCount": 3800054
+  },
+  {
+    "Author": "erdelf, Herculezz",
+    "Name": "A.ATK AutoDuty CN",
+    "Punchline": "AutoDuty",
+    "Description": "自动副本（汉化）\nA plugin to run dungeons for you with Trust, Duty Support, Squadrons, Variants, and Regular, Requires BossMod, vnavmesh and a Rotation Plugin (BossMod AutoRotation, Wrath or RotationSolverReborn)",
+    "InternalName": "AutoDuty",
+    "RepoUrl": "https://github.com/lsl1225/AutoDutyCN",
+    "AssemblyVersion": "0.0.0.398",
+    "DalamudApiLevel": "15",
+    "IconUrl": "https://s3.puni.sh/media/plugin/54/icon-15ug2vnr9m1.png",
+    "ImageUrls": [
+      "https://s3.puni.sh/media/plugin/54/image-15l1o9gf3yg.png",
+      "https://s3.puni.sh/media/plugin/54/image-gc84lu4pdpb.png",
+      "https://s3.puni.sh/media/plugin/54/image-vkvtqki3ggh.png",
+      "https://s3.puni.sh/media/plugin/54/image-pw9lcsan22.png",
+      "https://s3.puni.sh/media/plugin/54/image-5lu04i95hz8.png"
+    ],
+    "DownloadLinkInstall": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/lsl1225/AutoDutyCN/releases/latest/download/latest.zip"
+  },
+  {
     "Author": "Faye, Kage",
     "Name": "A.ATK BOCCHII",
     "InternalName": "BOCCHI",
@@ -51,11 +107,11 @@
       "OCH"
     ],
     "DalamudApiLevel": 15,
-    "AssemblyVersion": "5.1.0.1",
+    "AssemblyVersion": "5.1.0.2",
     "DownloadLinkInstall": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/OhKannaDuh/BOCCHI/releases/latest/download/latest.zip",
-    "DownloadCount": 333641,
-    "LastUpdated": 1798245633080
+    "DownloadCount": 337907,
+    "LastUpdated": 1798424439437
   },
   {
     "Author": "Team Wrath",
@@ -69,7 +125,7 @@
     ],
     "InternalName": "WrathCombo",
     "RepoUrl": "https://github.com/PunishXIV/WrathCombo",
-    "DownloadCount": 1327965,
+    "DownloadCount": 1328622,
     "LastUpdate": 1796223532,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/60/WrathCombo/versions/1.0.4.29/update/latest.zip",
@@ -93,7 +149,7 @@
     ],
     "InternalName": "Splatoon",
     "RepoUrl": "https://github.com/PunishXIV/Splatoon",
-    "DownloadCount": 2426269,
+    "DownloadCount": 2427460,
     "LastUpdate": 1794578642,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.2.34/update/latest.zip",
@@ -105,5 +161,30 @@
     "DownloadLinkTesting": "https://puni.sh/api/plugins/download/10/Splatoon/versions/3.9.3.5/install/testing.zip",
     "TestingDalamudApiLevel": "15",
     "IconUrl": "https://puni.sh/api/plugins/icon/10"
+  },
+  {
+    "Author": "RyougiS",
+    "Name": "A.ATK Pawprint",
+    "InternalName": "Pawprint",
+    "AssemblyVersion": "0.5.20.0",
+    "Description": "驯兽师自动\n驯兽师自动化捕获魔物",
+    "Punchline": "驯兽师自动化捕获魔物",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "Beastmaster",
+      "驯兽师",
+      "捕猎",
+      "斗兽奇弈"
+    ],
+    "RepoUrl": "https://github.com/a16239438/DalamudPlugins",
+    "IconUrl": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/icon.png",
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/a16239438/DalamudPlugins/main/plugins/Pawprint/latest.zip",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true
   }
 ]
